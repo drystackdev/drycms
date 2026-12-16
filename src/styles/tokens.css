@@ -21,7 +21,7 @@
     --dry-grey-900: #141a21;
 
     /* Every translucent neutral in Minimals is grey-500 at some alpha. */
-    --dry-grey-channel: 145 158 171;
+    --dry-grey-channel: 100 140 170;
 
     /* ----------------------------------------------------------- Intents */
     /* Only the BASE (`--dry-primary` etc) and `-foreground` (a contrast
@@ -33,20 +33,20 @@
      * recolor every shade that depends on it, with nothing to keep in sync
      * by hand. Percentages picked to land close to the original hand-tuned
      * Minimals values at the shipped defaults, not an exact reproduction. */
-    --dry-primary: #00a76f;
+    --dry-primary: #0284c7;
     --dry-primary-lighter: color-mix(in srgb, white 82%, var(--dry-primary) 18%);
     --dry-primary-light: color-mix(in srgb, white 45%, var(--dry-primary) 55%);
     --dry-primary-dark: color-mix(in srgb, black 25%, var(--dry-primary) 75%);
     --dry-primary-darker: color-mix(in srgb, black 45%, var(--dry-primary) 55%);
     --dry-primary-foreground: #ffffff;
 
-    --dry-secondary-main: #8e33ff;
+    --dry-secondary-main: #38bdf8;
     --dry-secondary-lighter: color-mix(in srgb, white 82%, var(--dry-secondary-main) 18%);
     --dry-secondary-light: color-mix(in srgb, white 45%, var(--dry-secondary-main) 55%);
     --dry-secondary-dark: color-mix(in srgb, black 25%, var(--dry-secondary-main) 75%);
     --dry-secondary-darker: color-mix(in srgb, black 45%, var(--dry-secondary-main) 55%);
 
-    --dry-info: #00b8d9;
+    --dry-info: #0ea5e9;
     --dry-info-lighter: color-mix(in srgb, white 82%, var(--dry-info) 18%);
     --dry-info-light: color-mix(in srgb, white 45%, var(--dry-info) 55%);
     --dry-info-dark: color-mix(in srgb, black 25%, var(--dry-info) 75%);
@@ -88,7 +88,7 @@
      * `-popover-foreground` are plain aliases of `-card`/`-foreground` (they
      * were always the same values, just duplicated) so overriding those two
      * covers all four for free. */
-    --dry-background: light-dark(#f9fafb, #141a21);
+    --dry-background: light-dark(#f0f9ff, #0b1a24);
     --dry-card: light-dark(#ffffff, #1c252e);
     --dry-foreground: light-dark(#1c252e, #ffffff);
     --dry-card-foreground: var(--dry-foreground);
@@ -96,7 +96,7 @@
     --dry-popover-foreground: var(--dry-foreground);
     --dry-sidebar: var(--dry-card);
     /* background.neutral */
-    --dry-muted: light-dark(#f4f6f8, #28323d);
+    --dry-muted: light-dark(#e0f2fe, #15303f);
 
     /* -------------------------------------------------------------- Text */
     /* `--dry-foreground` itself moved up into Surfaces (declared alongside
@@ -131,7 +131,7 @@
     /* ------------------------------------------------------ Lines & focus */
     --dry-border: rgb(var(--dry-grey-channel) / 20%);
     --dry-input: rgb(var(--dry-grey-channel) / 20%);
-    --dry-ring: var(--dry-foreground);
+    --dry-ring: var(--dry-primary);
 
     /* ------------------------------------------------------------- Shape */
     --dry-radius: 0.5rem;

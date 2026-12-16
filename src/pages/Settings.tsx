@@ -45,7 +45,7 @@ const FONT_OPTIONS = [
 ];
 
 const INTENT_COLOR_FIELDS: { key: keyof SystemSettingsValue; label: string; fallback: string }[] = [
-  { key: "primaryColor", label: "Primary", fallback: "#00a76f" },
+  { key: "primaryColor", label: "Primary", fallback: "#0284c7" },
   { key: "secondaryColor", label: "Secondary", fallback: "#8e33ff" },
   { key: "infoColor", label: "Info", fallback: "#00b8d9" },
   { key: "successColor", label: "Success", fallback: "#22c55e" },
@@ -206,7 +206,7 @@ export default function Settings() {
         // `memory.data` already uses).
         const stored = parseSystemSettingsData(entry?.value.data);
         const loaded: SystemSettingsValue = {
-          primaryColor: readColor(stored.primaryColor, "#00a76f"),
+          primaryColor: readColor(stored.primaryColor, "#0284c7"),
           secondaryColor: readColor(stored.secondaryColor, "#8e33ff"),
           infoColor: readColor(stored.infoColor, "#00b8d9"),
           successColor: readColor(stored.successColor, "#22c55e"),
@@ -239,7 +239,7 @@ export default function Settings() {
     if (!value) return;
     const errors: Record<string, string> = {};
     for (const key of ALL_COLOR_KEYS) {
-      if (!HEX_RE.test(value[key] as string)) errors[key] = "Must be a hex color like #00a76f.";
+      if (!HEX_RE.test(value[key] as string)) errors[key] = "Must be a hex color like #0284c7.";
     }
     setFieldErrors(errors);
     if (Object.keys(errors).length > 0) return;

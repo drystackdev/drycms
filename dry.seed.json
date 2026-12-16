@@ -1984,7 +1984,7 @@
       }
     },
     "system-settings": {
-      "data": "{\"primaryColor\":\"#2ec2d6\",\"secondaryColor\":\"#8e33ff\",\"infoColor\":\"#00b8d9\",\"successColor\":\"#22c55e\",\"warningColor\":\"#ffab00\",\"errorColor\":\"#ff5630\",\"backgroundColorLight\":\"#f9fafb\",\"backgroundColorDark\":\"#141a21\",\"cardColorLight\":\"#ffffff\",\"cardColorDark\":\"#1c252e\",\"textColorLight\":\"#1c252e\",\"textColorDark\":\"#ffffff\",\"fontFamily\":\"DM Sans Variable, DM Sans, ui-sans-serif, system-ui, sans-serif\",\"baseFontSize\":16,\"radius\":6}"
+      "data": "{\"primaryColor\":\"#0284c7\",\"secondaryColor\":\"#38bdf8\",\"infoColor\":\"#0ea5e9\",\"successColor\":\"#22c55e\",\"warningColor\":\"#ffab00\",\"errorColor\":\"#ff5630\",\"backgroundColorLight\":\"#f0f9ff\",\"backgroundColorDark\":\"#141a21\",\"cardColorLight\":\"#ffffff\",\"cardColorDark\":\"#1c252e\",\"textColorLight\":\"#1c252e\",\"textColorDark\":\"#ffffff\",\"fontFamily\":\"DM Sans Variable, DM Sans, ui-sans-serif, system-ui, sans-serif\",\"baseFontSize\":16,\"radius\":6}"
     },
     "system-google-verification": {
       "name": "google1234567890abcdef.html",
