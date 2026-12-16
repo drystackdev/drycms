@@ -94,7 +94,7 @@
   }
 
   .dry-richtext a {
-    color: var(--color-red-900);
+    color: var(--color-sky-900);
     text-decoration: underline;
     text-underline-offset: 2px;
   }

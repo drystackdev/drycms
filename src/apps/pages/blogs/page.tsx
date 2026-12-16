@@ -37,14 +37,14 @@ function BlogsFilterSection({ posts, categories }: { posts: PostCard[]; categori
             value={search}
             onInput={(e) => setSearch((e.target as HTMLInputElement).value)}
             placeholder="Tìm kiếm bài viết..."
-            class="w-full rounded-full border border-slate-300 py-2 pl-9 pr-4 text-sm text-slate-700 placeholder:text-slate-400 focus:border-red-600 focus:outline-none"
+            class="w-full rounded-full border border-slate-300 py-2 pl-9 pr-4 text-sm text-slate-700 placeholder:text-slate-400 focus:border-sky-600 focus:outline-none"
           />
         </div>
         <div class="flex flex-wrap gap-2">
           <button
             type="button"
             onClick={() => setActiveCategory(null)}
-            class={`rounded-full px-4 py-1.5 text-xs font-medium ${activeCategory === null ? "bg-red-800 text-white" : "bg-slate-100 text-slate-600"}`}
+            class={`rounded-full px-4 py-1.5 text-xs font-medium ${activeCategory === null ? "bg-sky-700 text-white" : "bg-slate-100 text-slate-600"}`}
           >
             Tất cả
           </button>
@@ -53,7 +53,7 @@ function BlogsFilterSection({ posts, categories }: { posts: PostCard[]; categori
               type="button"
               key={category.id}
               onClick={() => setActiveCategory(category.id)}
-              class={`rounded-full px-4 py-1.5 text-xs font-medium ${activeCategory === category.id ? "bg-red-800 text-white" : "bg-slate-100 text-slate-600"}`}
+              class={`rounded-full px-4 py-1.5 text-xs font-medium ${activeCategory === category.id ? "bg-sky-700 text-white" : "bg-slate-100 text-slate-600"}`}
             >
               {category.title}
             </button>
@@ -80,7 +80,7 @@ function BlogsFilterSection({ posts, categories }: { posts: PostCard[]; categori
                 <div class="h-40 bg-slate-200" />
               )}
               <div class="space-y-2 p-5">
-                <span class="text-xs font-semibold uppercase tracking-wide text-red-900">
+                <span class="text-xs font-semibold uppercase tracking-wide text-sky-900">
                   {post.category != null ? categoryNameById.get(post.category) : null}
                 </span>
                 <h3 class="text-base font-semibold text-slate-900">
@@ -116,7 +116,7 @@ export default async function BlogsPage() {
   return (
     <div class="mx-auto max-w-6xl px-4 py-16">
       <div class="max-w-2xl">
-        <span class="rounded-full bg-red-100 px-4 py-1 text-sm font-medium text-red-900">
+        <span class="rounded-full bg-sky-100 px-4 py-1 text-sm font-medium text-sky-900">
           {header.eyebrow}
         </span>
         <h1 class="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">

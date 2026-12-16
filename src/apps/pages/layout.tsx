@@ -42,7 +42,7 @@ function MobileNavToggle({ navLinks }: { navLinks: NavLink[] }) {
               <a
                 key={link.href}
                 href={link.href}
-                class="rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-red-50 hover:text-red-900"
+                class="rounded-md px-3 py-2 text-sm font-medium text-slate-700 hover:bg-sky-50 hover:text-sky-900"
               >
                 {link.label}
               </a>
@@ -74,9 +74,9 @@ export default async function RootLayout({ children }: { children?: unknown }) {
         <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
           <a
             href="/"
-            class="flex items-center gap-2 text-lg font-bold text-red-900"
+            class="flex items-center gap-2 text-lg font-bold text-sky-900"
           >
-            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-red-800 text-white">
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-sky-700 text-white">
               <svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
                 <path
                   fill-rule="evenodd"
@@ -92,7 +92,7 @@ export default async function RootLayout({ children }: { children?: unknown }) {
               <a
                 key={link.href}
                 href={link.href}
-                class="text-sm font-medium text-slate-600 hover:text-red-900"
+                class="text-sm font-medium text-slate-600 hover:text-sky-900"
               >
                 {link.label}
               </a>
@@ -100,7 +100,7 @@ export default async function RootLayout({ children }: { children?: unknown }) {
           </nav>
           <a
             href={site.headerCtaHref ?? "/contact"}
-            class="hidden rounded-full bg-red-800 px-4 py-2 text-sm font-semibold text-white hover:bg-red-900 sm:block"
+            class="hidden rounded-full bg-sky-700 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-900 sm:block"
           >
             {site.headerCtaLabel}
           </a>
@@ -113,7 +113,7 @@ export default async function RootLayout({ children }: { children?: unknown }) {
       <footer class="border-t border-slate-200 bg-slate-50">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-3">
           <div>
-            <p class="text-lg font-bold text-red-900">{site.brandName}</p>
+            <p class="text-lg font-bold text-sky-900">{site.brandName}</p>
             <p class="mt-2 text-sm leading-relaxed text-slate-600">{site.footerDescription}</p>
           </div>
           <div>
@@ -121,7 +121,7 @@ export default async function RootLayout({ children }: { children?: unknown }) {
             <ul class="mt-2 space-y-2 text-sm text-slate-600">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} class="hover:text-red-900">
+                  <a href={link.href} class="hover:text-sky-900">
                     {link.label}
                   </a>
                 </li>
@@ -132,17 +132,17 @@ export default async function RootLayout({ children }: { children?: unknown }) {
             <p class="text-sm font-semibold text-slate-900">Liên hệ</p>
             <ul class="mt-2 space-y-2 text-sm text-slate-600">
               <li>
-                <a href={`tel:${(site.phone ?? "").replace(/\D/g, "")}`} class="hover:text-red-900">
+                <a href={`tel:${(site.phone ?? "").replace(/\D/g, "")}`} class="hover:text-sky-900">
                   {site.phone}
                 </a>
               </li>
               <li>
-                <a href={`mailto:${site.email}`} class="hover:text-red-900">
+                <a href={`mailto:${site.email}`} class="hover:text-sky-900">
                   {site.email}
                 </a>
               </li>
               <li>
-                <a href={site.fanpageUrl} class="hover:text-red-900">
+                <a href={site.fanpageUrl} class="hover:text-sky-900">
                   Fanpage Facebook
                 </a>
               </li>

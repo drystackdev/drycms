@@ -23,7 +23,7 @@ export default async function AboutPage() {
             class="aspect-square w-full rounded-2xl object-cover object-bottom"
           />
           <div class="space-y-4">
-            <span class="rounded-full bg-red-100 px-4 py-1 text-sm font-medium text-red-900">
+            <span class="rounded-full bg-sky-100 px-4 py-1 text-sm font-medium text-sky-900">
               {intro.eyebrow}
             </span>
             <h1 class="text-3xl mt-2 font-bold text-slate-900 sm:text-4xl">
@@ -56,7 +56,7 @@ export default async function AboutPage() {
               key={item.text}
               class="flex items-start gap-3 text-sm leading-relaxed text-slate-600"
             >
-              <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-red-100 text-red-900">
+              <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sky-100 text-sky-900">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -85,8 +85,8 @@ export default async function AboutPage() {
           <ol class="mt-6 space-y-6 border-l border-slate-200 pl-6">
             {experienceItems.map((item) => (
               <li key={item.year} class="relative">
-                <span class="absolute -left-7.25 top-1 h-3 w-3 rounded-full bg-red-800" />
-                <p class="text-sm font-semibold text-red-900">{item.year}</p>
+                <span class="absolute -left-7.25 top-1 h-3 w-3 rounded-full bg-sky-700" />
+                <p class="text-sm font-semibold text-sky-900">{item.year}</p>
                 <p class="mt-1 text-sm leading-relaxed text-slate-600">
                   {item.description}
                 </p>
@@ -110,7 +110,7 @@ export default async function AboutPage() {
               href={item.href ?? "#"}
               target="_blank"
               rel="noreferrer"
-              class="group flex items-start gap-4 rounded-2xl border border-slate-200 p-5 hover:border-red-300 hover:bg-red-50"
+              class="group flex items-start gap-4 rounded-2xl border border-slate-200 p-5 hover:border-sky-300 hover:bg-sky-50"
             >
               {item.image ? (
                 <img
@@ -122,17 +122,17 @@ export default async function AboutPage() {
                 <div class="h-12 w-12 shrink-0 rounded-lg bg-slate-200" />
               )}
               <div class="flex-1">
-                <p class="text-xs font-semibold uppercase tracking-wide text-red-900">
+                <p class="text-xs font-semibold uppercase tracking-wide text-sky-900">
                   {item.outlet}
                 </p>
-                <p class="mt-1 text-sm font-semibold text-slate-900 group-hover:text-red-900">
+                <p class="mt-1 text-sm font-semibold text-slate-900 group-hover:text-sky-900">
                   {item.headline}
                 </p>
                 <p class="mt-1 text-xs text-slate-500">{item.date}</p>
               </div>
               <svg
                 viewBox="0 0 24 24"
-                class="mt-1 h-4 w-4 shrink-0 text-slate-400 group-hover:text-red-800"
+                class="mt-1 h-4 w-4 shrink-0 text-slate-400 group-hover:text-sky-700"
               >
                 <g fill="none" stroke="currentColor" stroke-width="1.5">
                   <path
@@ -149,14 +149,14 @@ export default async function AboutPage() {
       </section>
 
       <section class="mx-auto max-w-6xl px-4 py-16">
-        <div class="flex flex-col items-center gap-4 rounded-2xl bg-red-800 px-8 py-12 text-center text-white">
+        <div class="flex flex-col items-center gap-4 rounded-2xl bg-sky-700 px-8 py-12 text-center text-white">
           <h2 class="text-2xl font-bold">{bottomCta.heading}</h2>
-          <p class="max-w-xl text-sm leading-relaxed text-red-50">
+          <p class="max-w-xl text-sm leading-relaxed text-sky-50">
             {bottomCta.description}
           </p>
           <a
             href={bottomCta.ctaHref ?? "/contact"}
-            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-red-900 hover:bg-red-50"
+            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
           >
             {bottomCta.ctaLabel}
           </a>

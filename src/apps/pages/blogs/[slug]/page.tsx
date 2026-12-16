@@ -27,7 +27,7 @@ export default async function BlogDetailPage({
         </p>
         <a
           href="/blogs"
-          class="mt-6 inline-block text-sm font-medium text-red-900 hover:underline"
+          class="mt-6 inline-block text-sm font-medium text-sky-900 hover:underline"
         >
           ← Quay lại Blog
         </a>
@@ -60,12 +60,12 @@ export default async function BlogDetailPage({
 
   return (
     <article class="mx-auto max-w-5xl px-4 py-16">
-      <a href="/blogs" class="text-sm font-medium text-red-900 hover:underline">
+      <a href="/blogs" class="text-sm font-medium text-sky-900 hover:underline">
         ← Quay lại Blog
       </a>
 
       <div class="mt-4">
-        <span class="rounded-full bg-red-100 px-4 py-1 text-sm font-medium text-red-900">
+        <span class="rounded-full bg-sky-100 px-4 py-1 text-sm font-medium text-sky-900">
           {category?.title}
         </span>
         <h1 class="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">
@@ -105,23 +105,23 @@ export default async function BlogDetailPage({
         </div>
         <a
           href="/about"
-          class="ml-auto shrink-0 text-sm font-medium text-red-900 hover:underline"
+          class="ml-auto shrink-0 text-sm font-medium text-sky-900 hover:underline"
         >
           Xem thêm →
         </a>
       </div>
 
       {blogsPage ? (
-        <div class="mt-8 flex flex-col items-center gap-3 rounded-2xl bg-red-800 px-8 py-10 text-center text-white">
+        <div class="mt-8 flex flex-col items-center gap-3 rounded-2xl bg-sky-700 px-8 py-10 text-center text-white">
           <h2 class="text-xl font-bold">{blogsPage.bottomCta.heading}</h2>
           {blogsPage.bottomCta.description ? (
-            <p class="max-w-xl text-sm leading-relaxed text-red-50">
+            <p class="max-w-xl text-sm leading-relaxed text-sky-50">
               {blogsPage.bottomCta.description}
             </p>
           ) : null}
           <a
             href={blogsPage.bottomCta.ctaHref ?? "/contact"}
-            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-red-900 hover:bg-red-50"
+            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
           >
             {blogsPage.bottomCta.ctaLabel}
           </a>
@@ -136,7 +136,7 @@ export default async function BlogDetailPage({
               <a
                 key={relatedPost.slug}
                 href={`/blogs/${relatedPost.slug}`}
-                class="block overflow-hidden rounded-2xl border border-slate-200 hover:border-red-300"
+                class="block overflow-hidden rounded-2xl border border-slate-200 hover:border-sky-300"
               >
                 {relatedPost.image ? (
                   <img
@@ -148,7 +148,7 @@ export default async function BlogDetailPage({
                   <div class="h-32 bg-slate-200" />
                 )}
                 <div class="space-y-1 p-4">
-                  <span class="text-xs font-semibold uppercase tracking-wide text-red-900">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-sky-900">
                     {category?.title}
                   </span>
                   <h3 class="text-sm font-semibold text-slate-900">

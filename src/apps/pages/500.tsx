@@ -17,12 +17,12 @@ export default function ServerErrorPage() {
   return (
     <div class="flex min-h-screen items-center justify-center px-4 text-center">
       <div>
-        <p class="text-sm font-semibold uppercase tracking-wide text-red-900">500</p>
+        <p class="text-sm font-semibold uppercase tracking-wide text-sky-900">500</p>
         <h1 class="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">Đã có lỗi xảy ra</h1>
         <p class="mt-2 text-sm text-slate-600">Vui lòng thử lại sau ít phút.</p>
         <a
           href="/"
-          class="mt-6 inline-block text-sm font-medium text-red-900 hover:underline"
+          class="mt-6 inline-block text-sm font-medium text-sky-900 hover:underline"
         >
           ← Về trang chủ
         </a>

@@ -20,16 +20,16 @@ export default async function HomePage() {
 
   return (
     <div>
-      <section class="relative overflow-hidden bg-red-50">
+      <section class="relative overflow-hidden bg-sky-50">
         <div class="mx-auto flex max-w-6xl flex-col px-4 sm:flex-row sm:items-end">
           <div class="flex flex-col justify-center gap-1 py-10 sm:w-1/2 sm:py-24">
-            <span class="w-fit rounded-full bg-red-100 px-4 py-1 text-sm font-medium text-red-900">
+            <span class="w-fit rounded-full bg-sky-100 px-4 py-1 text-sm font-medium text-sky-900">
               {hero.eyebrow}
             </span>
             <h1 class="mt-4 text-5xl font-bold text-slate-900 uppercase">
               {hero.headline}
             </h1>
-            <p class="mt-2 text-lg font-semibold text-red-900">
+            <p class="mt-2 text-lg font-semibold text-sky-900">
               {hero.subtitle}
             </p>
             <p class="mt-4 max-w-lg text-sm leading-relaxed text-slate-600 sm:text-base">
@@ -38,13 +38,13 @@ export default async function HomePage() {
             <div class="mt-6 flex flex-wrap gap-3">
               <a
                 href="/blogs"
-                class="rounded-full bg-red-800 px-6 py-3 text-sm font-semibold text-white hover:bg-red-900"
+                class="rounded-full bg-sky-700 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-900"
               >
                 Xem bài viết
               </a>
               <a
                 href="/contact"
-                class="rounded-full border border-red-800 px-6 py-3 text-sm font-semibold text-red-900 hover:bg-red-50"
+                class="rounded-full border border-sky-700 px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
               >
                 Liên hệ tư vấn
               </a>
@@ -72,7 +72,7 @@ export default async function HomePage() {
               key={item.headline}
               class="rounded-2xl border border-slate-200 p-6"
             >
-              <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-red-100 text-red-900">
+              <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-sky-100 text-sky-900">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -117,7 +117,7 @@ export default async function HomePage() {
           </p>
           <a
             href={videoSection.ctaHref ?? "/blogs"}
-            class="mt-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-red-900 hover:bg-red-50"
+            class="mt-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
           >
             {videoSection.ctaLabel}
           </a>
@@ -130,7 +130,7 @@ export default async function HomePage() {
             <h2 class="text-2xl font-bold text-slate-900">{latestPostsSection.heading}</h2>
             <a
               href={latestPostsSection.viewAllHref ?? "/blogs"}
-              class="text-sm font-medium text-red-900 hover:underline"
+              class="text-sm font-medium text-sky-900 hover:underline"
             >
               Xem tất cả →
             </a>
@@ -148,7 +148,7 @@ export default async function HomePage() {
                   <div class="h-36 bg-slate-200" />
                 )}
                 <div class="space-y-2 p-5">
-                  <span class="text-xs font-semibold uppercase tracking-wide text-red-900">
+                  <span class="text-xs font-semibold uppercase tracking-wide text-sky-900">
                     {post.category !== null ? categoryNameById.get(post.category!) : null}
                   </span>
                   <h3 class="text-base font-semibold text-slate-900">
@@ -167,7 +167,7 @@ export default async function HomePage() {
           <h2 class="text-2xl font-bold text-slate-900">{pressSection.heading}</h2>
           <a
             href={pressSection.viewAllHref ?? "/about"}
-            class="text-sm font-medium text-red-900 hover:underline"
+            class="text-sm font-medium text-sky-900 hover:underline"
           >
             Xem tất cả →
           </a>
@@ -179,7 +179,7 @@ export default async function HomePage() {
               href={item.href ?? "#"}
               target="_blank"
               rel="noreferrer"
-              class="group flex items-start gap-4 rounded-2xl border border-slate-200 p-5 hover:border-red-300 hover:bg-red-50"
+              class="group flex items-start gap-4 rounded-2xl border border-slate-200 p-5 hover:border-sky-300 hover:bg-sky-50"
             >
               {item.image ? (
                 <img
@@ -191,17 +191,17 @@ export default async function HomePage() {
                 <div class="h-12 w-12 shrink-0 rounded-lg bg-slate-200" />
               )}
               <div class="flex-1">
-                <p class="text-xs font-semibold uppercase tracking-wide text-red-900">
+                <p class="text-xs font-semibold uppercase tracking-wide text-sky-900">
                   {item.outlet}
                 </p>
-                <p class="mt-1 text-sm font-semibold text-slate-900 group-hover:text-red-900">
+                <p class="mt-1 text-sm font-semibold text-slate-900 group-hover:text-sky-900">
                   {item.headline}
                 </p>
                 <p class="mt-1 text-xs text-slate-500">{item.date}</p>
               </div>
               <svg
                 viewBox="0 0 24 24"
-                class="mt-1 h-4 w-4 shrink-0 text-slate-400 group-hover:text-red-800"
+                class="mt-1 h-4 w-4 shrink-0 text-slate-400 group-hover:text-sky-700"
               >
                 <g fill="none" stroke="currentColor" stroke-width="1.5">
                   <path
@@ -218,14 +218,14 @@ export default async function HomePage() {
       </section>
 
       <section class="mx-auto max-w-6xl px-4 py-16">
-        <div class="flex flex-col items-center gap-4 rounded-2xl bg-red-800 px-8 py-12 text-center text-white">
+        <div class="flex flex-col items-center gap-4 rounded-2xl bg-sky-700 px-8 py-12 text-center text-white">
           <h2 class="text-2xl font-bold">{bottomCta.heading}</h2>
-          <p class="max-w-xl text-sm leading-relaxed text-red-50">
+          <p class="max-w-xl text-sm leading-relaxed text-sky-50">
             {bottomCta.description}
           </p>
           <a
             href={bottomCta.ctaHref ?? "/contact"}
-            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-red-900 hover:bg-red-50"
+            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
           >
             {bottomCta.ctaLabel}
           </a>
