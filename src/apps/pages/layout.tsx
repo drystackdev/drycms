@@ -65,7 +65,16 @@ export default async function RootLayout({ children }: { children?: unknown }) {
   const { rows: menus } = await dry()
     .collection("menu")
     .list({ select: { refs: true }, where: [{ field: "name", op: "eq", value: "Main Navigation" }] });
-  const navLinks: NavLink[] = menus[0]?.refs.map((ref) => ({ href: ref.href, label: ref.label })) ?? [];
+  const menuLinks: NavLink[] = menus[0]?.refs.map((ref) => ({ href: ref.href, label: ref.label })) ?? [];
+  // "Sản phẩm" sits right before the blog link. Injected here (not only in the
+  // seeded menu row) so a site whose stored menu predates the products section
+  // still shows it without editing live data.
+  const blogIndex = menuLinks.findIndex((link) => link.href === "/blogs");
+  const navLinks: NavLink[] = menuLinks.some((link) => link.href === "/san-pham")
+    ? menuLinks
+    : blogIndex >= 0
+      ? [...menuLinks.slice(0, blogIndex), { href: "/san-pham", label: "Sản phẩm" }, ...menuLinks.slice(blogIndex)]
+      : menuLinks;
   if (!site) return null;
 
   return (

@@ -50,6 +50,17 @@ export interface Role {
   user?: number[]; // relationmirror -> user, read-only
 }
 
+export interface Product {
+  id: number;
+  excerpt: string;
+  image?: string;
+  sortOrder?: number;
+  content: string;
+  title: string;
+  slug: string;
+  seo: Seo;
+}
+
 export interface Blog {
   id: number;
   category?: number | null; // relation -> category
@@ -274,6 +285,8 @@ export interface RoleRelations {
   user: User[];
 }
 
+export interface ProductRelations {}
+
 export interface BlogRelations {
   category: Category | null;
 }
@@ -304,7 +317,7 @@ export interface SystemSettingsRelations {}
 
 export interface GoogleVerificationRelations {}
 
-export type DryCollectionName = "user" | "menu" | "aiKey" | "role" | "blog" | "category" | "redirect" | "memory";
+export type DryCollectionName = "user" | "menu" | "aiKey" | "role" | "product" | "blog" | "category" | "redirect" | "memory";
 export type DrySingletonName = "homepage" | "about" | "contact" | "siteSettings" | "seoDefaults" | "blogsPage" | "systemSettings" | "googleVerification";
 
 export interface DryCollectionMap {
@@ -312,6 +325,7 @@ export interface DryCollectionMap {
   "menu": Menu;
   "aiKey": AiKey;
   "role": Role;
+  "product": Product;
   "blog": Blog;
   "category": Category;
   "redirect": Redirect;
@@ -334,6 +348,7 @@ export interface DryCollectionRelationsMap {
   "menu": MenuRelations;
   "aiKey": AiKeyRelations;
   "role": RoleRelations;
+  "product": ProductRelations;
   "blog": BlogRelations;
   "category": CategoryRelations;
   "redirect": RedirectRelations;

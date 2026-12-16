@@ -818,6 +818,87 @@
       }
     },
     {
+      "id": "app-product",
+      "kind": "collection",
+      "name": "product",
+      "label": "Sản phẩm",
+      "description": "Sản phẩm / dịch vụ giới thiệu trên website (không hiển thị giá).",
+      "features": {
+        "slug": true,
+        "seo": true
+      },
+      "fields": [
+        {
+          "id": "app-product-excerpt",
+          "name": "excerpt",
+          "label": "Mô tả ngắn",
+          "type": "text",
+          "config": {
+            "multiline": true
+          },
+          "validation": {
+            "required": true
+          },
+          "order": 0
+        },
+        {
+          "id": "app-product-image",
+          "name": "image",
+          "label": "Ảnh",
+          "type": "image",
+          "config": {
+            "multiple": false
+          },
+          "validation": {},
+          "order": 1
+        },
+        {
+          "id": "app-product-order",
+          "name": "sortOrder",
+          "label": "Thứ tự",
+          "type": "number",
+          "config": {
+            "step": 1
+          },
+          "validation": {},
+          "default": 0,
+          "order": 2
+        },
+        {
+          "id": "app-product-content",
+          "name": "content",
+          "label": "Nội dung chi tiết",
+          "type": "richtext",
+          "config": {
+            "inline": false,
+            "layoutContent": true,
+            "bold": true,
+            "italic": true,
+            "underline": true,
+            "color": true,
+            "link": true,
+            "heading": true,
+            "alignment": true,
+            "lists": true,
+            "image": true,
+            "component": true,
+            "table": true,
+            "grid": true,
+            "fullscreen": true
+          },
+          "validation": {
+            "required": true
+          },
+          "order": 3
+        }
+      ],
+      "version": 1,
+      "fieldSides": {
+        "app-product-content": "left"
+      },
+      "deletedFieldIds": []
+    },
+    {
       "id": "app-blog",
       "kind": "collection",
       "name": "blog",
@@ -2006,6 +2087,11 @@
           "label": "Giới thiệu",
           "description": null,
           "href": "/about"
+        },
+        {
+          "label": "Sản phẩm",
+          "description": null,
+          "href": "/san-pham"
         },
         {
           "label": "Blog",
