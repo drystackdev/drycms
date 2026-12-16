@@ -161,3 +161,19 @@
     min-width: 0;
   }
 }
+
+/* Vancor brand scale (apps/design-tokens.css of the Vancor web app): the
+ * public site uses Tailwind sky classes, remapped here so every class follows it. */
+@theme {
+  --color-sky-50: #eef7fe;
+  --color-sky-100: #c8e4fb;
+  --color-sky-200: #a3d3f9;
+  --color-sky-300: #5eb2f5;
+  --color-sky-400: #2b9ff2;
+  --color-sky-500: #078dee;
+  --color-sky-600: #078dee;
+  --color-sky-700: #0665ba;
+  --color-sky-800: #055099;
+  --color-sky-900: #044387;
+  --color-sky-950: #032e5e;
+}

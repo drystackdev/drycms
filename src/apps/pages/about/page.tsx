@@ -149,7 +149,8 @@ export default async function AboutPage() {
       </section>
 
       <section class="mx-auto max-w-6xl px-4 py-16">
-        <div class="flex flex-col items-center gap-4 rounded-2xl bg-sky-700 px-8 py-12 text-center text-white">
+        <div class="relative isolate overflow-hidden flex flex-col items-center gap-4 rounded-2xl bg-sky-700 px-8 py-12 text-center text-white">
+          <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 opacity-15" style={{ backgroundImage: "radial-gradient(circle, #ffffff 1.5px, transparent 1.6px)", backgroundSize: "20px 20px" }} />
           <h2 class="text-2xl font-bold">{bottomCta.heading}</h2>
           <p class="max-w-xl text-sm leading-relaxed text-sky-50">
             {bottomCta.description}

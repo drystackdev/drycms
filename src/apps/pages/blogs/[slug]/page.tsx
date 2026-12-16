@@ -112,7 +112,8 @@ export default async function BlogDetailPage({
       </div>
 
       {blogsPage ? (
-        <div class="mt-8 flex flex-col items-center gap-3 rounded-2xl bg-sky-700 px-8 py-10 text-center text-white">
+        <div class="relative isolate overflow-hidden mt-8 flex flex-col items-center gap-3 rounded-2xl bg-sky-700 px-8 py-10 text-center text-white">
+          <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 opacity-15" style={{ backgroundImage: "radial-gradient(circle, #ffffff 1.5px, transparent 1.6px)", backgroundSize: "20px 20px" }} />
           <h2 class="text-xl font-bold">{blogsPage.bottomCta.heading}</h2>
           {blogsPage.bottomCta.description ? (
             <p class="max-w-xl text-sm leading-relaxed text-sky-50">
