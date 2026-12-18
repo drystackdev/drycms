@@ -103,7 +103,7 @@ export default async function ContactPage() {
               class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-700 placeholder:text-slate-400 focus:border-sky-600 focus:outline-none"
             />
           </div>
-          <button type="submit" class="w-full rounded-full bg-sky-700 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-900">
+          <button type="submit" class="w-full btn btn-primary px-6 py-3 text-sm">
             Gửi thông tin
           </button>
         </form>

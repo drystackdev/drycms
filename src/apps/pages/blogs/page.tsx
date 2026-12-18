@@ -44,7 +44,7 @@ function BlogsFilterSection({ posts, categories }: { posts: PostCard[]; categori
           <button
             type="button"
             onClick={() => setActiveCategory(null)}
-            class={`rounded-full px-4 py-1.5 text-xs font-medium ${activeCategory === null ? "bg-sky-700 text-white" : "bg-slate-100 text-slate-600"}`}
+            class={`btn px-4 py-1.5 text-xs ${activeCategory === null ? "btn-primary" : "btn-chip"}`}
           >
             Tất cả
           </button>
@@ -53,7 +53,7 @@ function BlogsFilterSection({ posts, categories }: { posts: PostCard[]; categori
               type="button"
               key={category.id}
               onClick={() => setActiveCategory(category.id)}
-              class={`rounded-full px-4 py-1.5 text-xs font-medium ${activeCategory === category.id ? "bg-sky-700 text-white" : "bg-slate-100 text-slate-600"}`}
+              class={`btn px-4 py-1.5 text-xs ${activeCategory === category.id ? "btn-primary" : "btn-chip"}`}
             >
               {category.title}
             </button>

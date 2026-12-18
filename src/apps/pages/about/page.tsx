@@ -157,7 +157,7 @@ export default async function AboutPage() {
           </p>
           <a
             href={bottomCta.ctaHref ?? "/contact"}
-            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
+            class="btn btn-light px-6 py-3 text-sm"
           >
             {bottomCta.ctaLabel}
           </a>

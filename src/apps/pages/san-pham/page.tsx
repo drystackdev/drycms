@@ -43,7 +43,7 @@ export default async function ProductsPage() {
                   </a>
                   <a
                     href="/contact"
-                    class="ml-auto rounded-full bg-sky-700 px-4 py-2 text-xs font-semibold text-white hover:bg-sky-900"
+                    class="ml-auto btn btn-primary px-4 py-2 text-xs"
                   >
                     Tư vấn
                   </a>

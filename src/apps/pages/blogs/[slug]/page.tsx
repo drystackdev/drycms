@@ -122,7 +122,7 @@ export default async function BlogDetailPage({
           ) : null}
           <a
             href={blogsPage.bottomCta.ctaHref ?? "/contact"}
-            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
+            class="btn btn-light px-6 py-3 text-sm"
           >
             {blogsPage.bottomCta.ctaLabel}
           </a>

@@ -21,7 +21,27 @@ export default async function HomePage() {
   return (
     <div>
       <section class="relative overflow-hidden bg-sky-50">
-        <div class="mx-auto flex max-w-6xl flex-col px-4 sm:flex-row sm:items-end">
+        <div class="hero-waves" aria-hidden="true">
+          <svg viewBox="0 0 2880 120" preserveAspectRatio="none" class="hero-wave hero-wave-back">
+            <defs>
+              <linearGradient id="hero-wave-back" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#b9d6fb" stop-opacity="0.55" />
+                <stop offset="1" stop-color="#dcebff" stop-opacity="0.9" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#hero-wave-back)" d="M0 60 C240 10 480 10 720 60 S1200 110 1440 60 S1920 10 2160 60 S2640 110 2880 60 V120 H0 Z" />
+          </svg>
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none" class="hero-wave hero-wave-front">
+            <defs>
+              <linearGradient id="hero-wave-front" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity="0.75" />
+                <stop offset="1" stop-color="#ffffff" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#hero-wave-front)" d="M0 80 C240 40 480 40 720 80 S1200 120 1440 80 V120 H0 Z" />
+          </svg>
+        </div>
+        <div class="relative z-10 mx-auto flex max-w-6xl flex-col px-4 pb-10 sm:flex-row sm:items-end sm:pb-16">
           <div class="flex flex-col justify-center gap-1 py-10 sm:w-1/2 sm:py-24">
             <span class="w-fit rounded-full bg-sky-100 px-4 py-1 text-sm font-medium text-sky-900">
               {hero.eyebrow}
@@ -38,13 +58,13 @@ export default async function HomePage() {
             <div class="mt-6 flex flex-wrap gap-3">
               <a
                 href="/blogs"
-                class="rounded-full bg-sky-700 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-900"
+                class="btn btn-primary px-6 py-3 text-sm"
               >
                 Xem bài viết
               </a>
               <a
                 href="/contact"
-                class="rounded-full border border-sky-700 px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
+                class="btn btn-outline px-6 py-3 text-sm"
               >
                 Liên hệ tư vấn
               </a>
@@ -117,7 +137,7 @@ export default async function HomePage() {
           </p>
           <a
             href={videoSection.ctaHref ?? "/blogs"}
-            class="mt-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
+            class="mt-2 btn btn-light px-6 py-3 text-sm"
           >
             {videoSection.ctaLabel}
           </a>
@@ -226,7 +246,7 @@ export default async function HomePage() {
           </p>
           <a
             href={bottomCta.ctaHref ?? "/contact"}
-            class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50"
+            class="btn btn-light px-6 py-3 text-sm"
           >
             {bottomCta.ctaLabel}
           </a>

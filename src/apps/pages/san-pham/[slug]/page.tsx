@@ -26,7 +26,7 @@ export default async function ProductDetailPage({ params }: { params: { slug: st
         </div>
         <a
           href="/contact"
-          class="shrink-0 rounded-full bg-sky-700 px-6 py-3 text-center text-sm font-semibold text-white hover:bg-sky-900"
+          class="shrink-0 btn btn-primary px-6 py-3 text-sm"
         >
           Tư vấn
         </a>
@@ -52,7 +52,7 @@ export default async function ProductDetailPage({ params }: { params: { slug: st
         <p class="max-w-xl text-sm leading-relaxed text-sky-50">
           Liên hệ để được tư vấn riêng tư, tận tâm và phù hợp với nhu cầu của bạn.
         </p>
-        <a href="/contact" class="rounded-full bg-white px-6 py-3 text-sm font-semibold text-sky-900 hover:bg-sky-50">
+        <a href="/contact" class="btn btn-light px-6 py-3 text-sm">
           Tư vấn
         </a>
       </div>

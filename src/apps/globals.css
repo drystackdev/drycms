@@ -162,18 +162,109 @@
   }
 }
 
-/* Vancor brand scale (apps/design-tokens.css of the Vancor web app): the
- * public site uses Tailwind sky classes, remapped here so every class follows it. */
+/* Brand scale from the PrEP poster: the public site uses Tailwind sky
+ * classes, remapped here so every class follows it. */
 @theme {
-  --color-sky-50: #eef7fe;
-  --color-sky-100: #c8e4fb;
-  --color-sky-200: #a3d3f9;
-  --color-sky-300: #5eb2f5;
-  --color-sky-400: #2b9ff2;
-  --color-sky-500: #078dee;
-  --color-sky-600: #078dee;
-  --color-sky-700: #0665ba;
-  --color-sky-800: #055099;
-  --color-sky-900: #044387;
-  --color-sky-950: #032e5e;
+  --color-sky-50: #f2f6fe;
+  --color-sky-100: #dcebff;
+  --color-sky-200: #b9d6fb;
+  --color-sky-300: #7db4f7;
+  --color-sky-400: #3d8bef;
+  --color-sky-500: #0c7fec;
+  --color-sky-600: #065ee1;
+  --color-sky-700: #0a4fc0;
+  --color-sky-800: #0b3f99;
+  --color-sky-900: #1d2f6b;
+  --color-sky-950: #141f4a;
+}
+/* Poster PrEP palette: primary blue #065ee1, bright #0c7fec, navy #353c6b,
+ * accent yellow #fdd62d. One button style, gradient kept subtle. */
+@layer components {
+  .hero-waves {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 3.5rem;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  @media (min-width: 640px) {
+    .hero-waves {
+      height: 5.5rem;
+    }
+  }
+  .hero-wave {
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+  }
+  .hero-wave-back {
+    left: 0;
+    width: 200%;
+    animation: hero-wave-drift 28s linear infinite;
+  }
+  .hero-wave-front {
+    left: 0;
+    width: 100%;
+  }
+  @keyframes hero-wave-drift {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-wave-back {
+      animation: none;
+    }
+  }
+  .btn {
+    display: inline-block;
+    border-radius: 9999px;
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  }
+  .btn:focus-visible {
+    outline: 3px solid #fdd62d;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #1d2f6b;
+  }
+  .btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+  }
+  .btn:active {
+    transform: translateY(0);
+    filter: brightness(0.94);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn,
+    .btn:hover {
+      transform: none;
+      transition: none;
+    }
+  }
+  .btn-primary {
+    color: #fff;
+    background-image: linear-gradient(135deg, #0b69de 0%, #0a4fc0 100%);
+    box-shadow: 0 2px 8px rgb(6 94 225 / 0.28);
+  }
+  .btn-primary:hover {
+    box-shadow: 0 4px 14px rgb(6 94 225 / 0.38);
+  }
+  .btn-light {
+    color: #1d2f6b;
+    background-image: linear-gradient(135deg, #ffffff 0%, #dcebff 100%);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.14);
+  }
+  .btn-outline {
+    color: #1d2f6b;
+    border: 1px solid #065ee1;
+    background-image: linear-gradient(135deg, #ffffff 0%, #f2f6fe 100%);
+  }
+  .btn-chip {
+    color: #334155;
+    background-image: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+    box-shadow: inset 0 0 0 1px #cbd5e1;
+  }
 }

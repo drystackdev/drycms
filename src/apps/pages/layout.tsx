@@ -109,7 +109,7 @@ export default async function RootLayout({ children }: { children?: unknown }) {
           </nav>
           <a
             href={site.headerCtaHref ?? "/contact"}
-            class="hidden rounded-full bg-sky-700 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-900 sm:block"
+            class="hidden btn btn-primary px-4 py-2 text-sm sm:block"
           >
             {site.headerCtaLabel}
           </a>
