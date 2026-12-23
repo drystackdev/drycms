@@ -1,3 +1,5 @@
+import { ProductCarousel } from "../components/ProductCarousel.js";
+
 function formatDate(date: Date): string {
   return date.toLocaleDateString("vi-VN", { day: "2-digit", month: "2-digit", year: "numeric" });
 }
@@ -11,6 +13,10 @@ export default async function HomePage() {
     select: { slug: true, title: true, image: true, date: true, category: true },
     sort: { field: "date", dir: "desc" },
     pageSize: 3,
+  });
+  const { rows: products } = await dry().collection("product").list({
+    select: { slug: true, title: true, image: true, sortOrder: true },
+    sort: { field: "sortOrder", dir: "asc" },
   });
   const { rows: categories } = await dry().collection("category").list({ select: { title: true } });
   const categoryNameById = new Map(categories.map((c) => [c.id, c.title]));
@@ -84,6 +90,20 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {products.length > 0 ? (
+        <section class="bg-white py-10">
+          <div class="mx-auto mb-5 flex max-w-6xl items-end justify-between px-4">
+            <h2 class="text-2xl font-bold text-slate-900">Sản phẩm</h2>
+            <a href="/san-pham" class="text-sm font-medium text-sky-900 hover:underline">
+              Xem tất cả →
+            </a>
+          </div>
+          <div class="mx-auto max-w-6xl pl-4">
+            <ProductCarousel products={products.map((p) => ({ slug: p.slug, title: p.title, image: p.image }))} />
+          </div>
+        </section>
+      ) : null}
 
       <section class="mx-auto max-w-6xl px-4 py-16">
         <div class="grid gap-6 sm:grid-cols-3">

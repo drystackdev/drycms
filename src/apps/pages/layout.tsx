@@ -79,7 +79,7 @@ export default async function RootLayout({ children }: { children?: unknown }) {
 
   return (
     <div class="flex min-h-screen flex-col bg-white font-sans text-slate-900">
-      <header class="sticky top-0 z-10 border-b border-slate-200 bg-white/90 backdrop-blur">
+      <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
           <a
             href="/"

@@ -5,6 +5,8 @@
     "@preact/signals": "^2.10.0",
     "dayjs": "^1.11.21",
     "dompurify": "^3.4.12",
+    "embla-carousel": "^8.6.0",
+    "embla-carousel-auto-scroll": "^8.6.0",
     "fuzzysort": "^3.1.0",
     "marked": "^18.0.7",
     "overlayscrollbars": "^2.16.0",
